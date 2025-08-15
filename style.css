@@ -1,0 +1,109 @@
+/*Style général de la page*/body{
+   font-family: Arial, sans-serif;
+   background-color: #f5f5f5;
+   color: #333;
+   margin: 20px;
+
+}
+/*Titre principal*/h1{
+    color: #007bff;
+    text-align: center;
+
+}
+/*Images */img{
+    width: 300px;
+    height: auto;
+    margin: 10px;
+    border-radius: 10px;
+
+}
+/*Bouton */ button{
+    padding: 10px 20px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+/* couleur de fond*/body{
+    background-color: lightblue;
+}
+/*couleur du texte*/p{
+    color: red;
+}
+/*couleur d'un paragraphe*/P{
+    color: green;
+}
+/*couleur de la bordure*/div{
+    color: 2px solid blue ;
+}
+body{
+    background-color: #f2f2f2;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #333;
+    font-size: 16px;
+}
+h1{
+    color: #007acc;
+}
+header{
+      background-color: #349834;
+      /*couleur d'arrière-plan*/
+      font-size: 24px; /* taille de la police*/
+
+}
+main{
+    background-color: #f5f5f5;/*couleur d'arrière-plan*/
+    font-size: 17px;/* taille de la police */
+}
+nav{
+    background-color: #2ecc71; /*couleur d'arrière-plan*/
+}
+footer{
+    background-color: #33333333; /*couleur d'arrière-plan*/
+}
+li{
+    display: inline-block; /* ou block, selon le besoin */
+    width: 120px; /*ajuste la largeur selon ton desing*/
+}
+h1{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #33333333;
+}
+P{
+    line-height: 1.6; /*ou une valeur en px,par exemple 24px*/
+}
+
+
+div{
+    background-color: lightblue;
+    width: 300px;
+    height: 200px;
+    border: 2px solid black;
+    padding: 10px;
+    margin: 20px;
+
+}
+ma boite{ 
+    background-color: pink;
+    text-align: center;
+}
+div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+saint{
+    min-height: 100px;
+
+}
+
+
+
+
+
+
